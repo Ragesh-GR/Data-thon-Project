@@ -1,0 +1,201 @@
+Faculty_ID,Faculty_Name,Department,Subject,Experience_Years,Student_Feedback,Pass_Percentage,Average_Marks,Attendance_Rate,Assignments_Completed,Research_Publications,Performance_Rating
+F101,Dr. Faculty1,CSE,OS,1,4.5,77,67,84,81,21,Good
+F102,Dr. Faculty2,CSE,OS,19,4.0,70,62,86,85,16,Average
+F103,Dr. Faculty3,CSE,ML,18,3.6,90,82,97,91,7,Very Good
+F104,Dr. Faculty4,Civil,Structures,9,4.7,70,84,85,100,13,Good
+F105,Dr. Faculty5,EEE,Power,5,3.6,94,70,83,80,12,Good
+F106,Dr. Faculty6,EEE,Machines,12,4.3,95,61,94,95,3,Very Good
+F107,Dr. Faculty7,CSE,Python,18,3.7,90,79,91,96,6,Good
+F108,Dr. Faculty8,CSE,DBMS,8,4.6,72,87,87,81,12,Very Good
+F109,Dr. Faculty9,ME,Thermo,12,3.5,81,66,88,100,21,Average
+F110,Dr. Faculty10,Civil,Geotech,6,4.2,77,65,94,90,8,Good
+F111,Dr. Faculty11,Civil,Structures,8,4.4,96,84,81,85,1,Very Good
+F112,Dr. Faculty12,ME,Fluid,9,3.3,99,90,98,100,10,Very Good
+F113,Dr. Faculty13,ME,Fluid,13,4.8,90,74,84,86,4,Very Good
+F114,Dr. Faculty14,Civil,Surveying,18,3.7,88,73,98,90,11,Good
+F115,Dr. Faculty15,ECE,VLSI,17,4.1,94,61,83,82,20,Good
+F116,Dr. Faculty16,ME,Thermo,20,3.3,82,79,94,94,8,Good
+F117,Dr. Faculty17,CSE,ML,18,4.6,94,80,90,81,9,Very Good
+F118,Dr. Faculty18,ECE,VLSI,15,3.2,93,88,88,94,24,Good
+F119,Dr. Faculty19,Civil,Surveying,4,4.8,79,86,96,97,6,Very Good
+F120,Dr. Faculty20,EEE,Machines,6,4.2,94,89,96,78,19,Excellent
+F121,Dr. Faculty21,ME,Fluid,1,3.4,81,88,89,85,1,Good
+F122,Dr. Faculty22,Civil,Surveying,3,3.4,85,86,82,95,24,Good
+F123,Dr. Faculty23,ECE,VLSI,16,4.9,75,68,96,97,13,Very Good
+F124,Dr. Faculty24,Civil,Structures,7,4.5,82,81,91,92,16,Very Good
+F125,Dr. Faculty25,CSE,OS,8,3.6,80,60,98,95,7,Good
+F126,Dr. Faculty26,ECE,Microprocessors,1,3.3,90,61,87,80,1,Average
+F127,Dr. Faculty27,CSE,OS,17,3.6,91,75,86,95,4,Good
+F128,Dr. Faculty28,Civil,Surveying,16,3.6,85,85,93,84,3,Good
+F129,Dr. Faculty29,ME,Thermo,12,4.0,84,87,81,99,20,Good
+F130,Dr. Faculty30,CSE,Java,13,4.5,95,87,83,85,6,Very Good
+F131,Dr. Faculty31,Civil,Structures,15,3.5,75,68,94,85,2,Average
+F132,Dr. Faculty32,Civil,Surveying,4,3.3,87,86,80,80,24,Good
+F133,Dr. Faculty33,ECE,Communication,14,4.1,76,87,92,79,5,Very Good
+F134,Dr. Faculty34,CSE,OS,13,3.7,95,85,94,87,13,Very Good
+F135,Dr. Faculty35,ME,Thermo,5,3.5,76,90,81,96,23,Good
+F136,Dr. Faculty36,EEE,Control,2,3.3,85,76,96,83,1,Good
+F137,Dr. Faculty37,CSE,OS,6,3.3,72,81,87,90,3,Average
+F138,Dr. Faculty38,ECE,Microprocessors,19,4.3,89,62,93,99,18,Good
+F139,Dr. Faculty39,EEE,Control,7,4.4,80,67,88,90,4,Good
+F140,Dr. Faculty40,EEE,Control,15,3.8,94,89,82,78,14,Very Good
+F141,Dr. Faculty41,Civil,Surveying,4,3.3,76,76,88,82,11,Average
+F142,Dr. Faculty42,ECE,Digital,12,3.7,84,86,97,100,9,Very Good
+F143,Dr. Faculty43,Civil,Surveying,10,4.9,73,90,84,86,3,Very Good
+F144,Dr. Faculty44,Civil,Geotech,5,3.7,89,66,90,84,21,Good
+F145,Dr. Faculty45,EEE,Machines,17,4.1,98,89,81,80,20,Very Good
+F146,Dr. Faculty46,EEE,Machines,2,3.2,94,64,88,83,23,Good
+F147,Dr. Faculty47,Civil,Structures,14,4.2,73,62,84,95,1,Average
+F148,Dr. Faculty48,Civil,Surveying,18,3.5,74,61,89,89,25,Average
+F149,Dr. Faculty49,EEE,Control,7,4.4,91,63,91,95,13,Good
+F150,Dr. Faculty50,ECE,VLSI,8,4.8,95,85,85,91,0,Excellent
+F151,Dr. Faculty51,EEE,Control,14,4.6,97,83,87,86,5,Very Good
+F152,Dr. Faculty52,CSE,DBMS,13,4.8,97,75,87,84,14,Very Good
+F153,Dr. Faculty53,EEE,Power,8,3.6,91,66,92,88,8,Good
+F154,Dr. Faculty54,EEE,Power,12,4.4,82,81,97,88,0,Very Good
+F155,Dr. Faculty55,EEE,Machines,6,4.2,78,61,83,97,13,Average
+F156,Dr. Faculty56,EEE,Machines,14,4.3,86,63,92,96,6,Good
+F157,Dr. Faculty57,CSE,Java,14,3.2,99,85,97,99,23,Very Good
+F158,Dr. Faculty58,EEE,Control,14,3.3,91,89,90,97,10,Very Good
+F159,Dr. Faculty59,CSE,DBMS,10,4.1,91,73,90,90,22,Very Good
+F160,Dr. Faculty60,Civil,Surveying,5,3.5,91,90,92,99,23,Very Good
+F161,Dr. Faculty61,Civil,Surveying,19,3.7,87,86,80,87,9,Good
+F162,Dr. Faculty62,ME,Fluid,19,4.3,80,74,94,92,21,Good
+F163,Dr. Faculty63,Civil,Structures,16,4.6,95,83,85,99,2,Very Good
+F164,Dr. Faculty64,Civil,Surveying,20,3.8,96,90,87,99,9,Very Good
+F165,Dr. Faculty65,ECE,VLSI,5,3.2,77,75,82,92,13,Average
+F166,Dr. Faculty66,ME,Design,16,3.9,74,80,80,81,24,Good
+F167,Dr. Faculty67,ECE,VLSI,6,4.6,92,76,94,79,17,Very Good
+F168,Dr. Faculty68,CSE,DBMS,15,3.4,84,81,96,95,19,Good
+F169,Dr. Faculty69,ME,Fluid,20,4.7,98,76,93,95,14,Excellent
+F170,Dr. Faculty70,ME,Fluid,15,3.7,77,86,88,94,15,Good
+F171,Dr. Faculty71,EEE,Control,15,3.3,79,67,88,88,10,Average
+F172,Dr. Faculty72,CSE,Python,5,3.5,82,82,84,100,6,Good
+F173,Dr. Faculty73,ME,Design,14,3.8,84,73,81,84,13,Good
+F174,Dr. Faculty74,Civil,Structures,1,4.7,94,78,92,93,0,Very Good
+F175,Dr. Faculty75,EEE,Control,13,4.7,96,73,97,95,25,Excellent
+F176,Dr. Faculty76,ECE,Communication,16,3.6,83,75,80,90,10,Good
+F177,Dr. Faculty77,ECE,Digital,15,4.9,89,77,80,90,18,Very Good
+F178,Dr. Faculty78,CSE,DBMS,14,3.4,84,65,81,86,12,Average
+F179,Dr. Faculty79,ECE,Communication,15,3.8,94,88,92,86,24,Very Good
+F180,Dr. Faculty80,EEE,Control,3,4.0,93,77,81,89,7,Good
+F181,Dr. Faculty81,CSE,Java,2,4.6,77,66,80,97,4,Good
+F182,Dr. Faculty82,ECE,Microprocessors,16,4.4,88,90,86,92,22,Very Good
+F183,Dr. Faculty83,EEE,Power,6,4.3,93,82,83,83,9,Very Good
+F184,Dr. Faculty84,Civil,Surveying,1,4.9,88,81,92,90,22,Very Good
+F185,Dr. Faculty85,CSE,DBMS,19,4.4,90,67,83,100,24,Good
+F186,Dr. Faculty86,Civil,Structures,4,4.6,88,85,81,89,17,Very Good
+F187,Dr. Faculty87,EEE,Machines,3,4.1,80,60,93,93,3,Good
+F188,Dr. Faculty88,EEE,Control,15,4.5,83,65,96,98,8,Good
+F189,Dr. Faculty89,Civil,Surveying,16,4.0,96,83,98,86,10,Very Good
+F190,Dr. Faculty90,CSE,ML,9,4.8,77,84,94,96,19,Very Good
+F191,Dr. Faculty91,EEE,Machines,1,4.1,80,65,95,84,11,Good
+F192,Dr. Faculty92,EEE,Control,9,4.8,92,88,88,95,0,Excellent
+F193,Dr. Faculty93,ECE,Communication,3,3.6,83,75,97,85,22,Good
+F194,Dr. Faculty94,ME,Fluid,15,4.6,72,69,87,90,22,Good
+F195,Dr. Faculty95,EEE,Control,19,3.9,87,76,91,91,23,Good
+F196,Dr. Faculty96,EEE,Control,12,4.5,78,69,88,85,3,Good
+F197,Dr. Faculty97,ECE,Communication,11,3.4,87,90,85,84,6,Good
+F198,Dr. Faculty98,EEE,Machines,19,5.0,86,79,89,81,6,Very Good
+F199,Dr. Faculty99,ECE,Digital,12,3.5,70,82,97,82,8,Good
+F200,Dr. Faculty100,CSE,OS,18,3.7,74,80,95,81,0,Good
+F201,Dr. Faculty101,EEE,Power,16,4.1,80,65,81,86,15,Good
+F202,Dr. Faculty102,CSE,OS,13,4.1,88,80,81,82,4,Good
+F203,Dr. Faculty103,EEE,Control,3,5.0,73,77,93,97,19,Very Good
+F204,Dr. Faculty104,ECE,Microprocessors,17,3.9,99,74,89,96,13,Very Good
+F205,Dr. Faculty105,Civil,Structures,20,3.3,93,63,86,98,6,Good
+F206,Dr. Faculty106,CSE,ML,6,3.6,87,62,85,78,13,Average
+F207,Dr. Faculty107,Civil,Surveying,16,3.7,77,69,89,100,14,Good
+F208,Dr. Faculty108,ECE,VLSI,9,4.6,90,78,86,91,3,Very Good
+F209,Dr. Faculty109,ECE,Microprocessors,9,4.7,72,61,85,87,19,Good
+F210,Dr. Faculty110,ME,Design,4,4.0,79,82,92,86,16,Good
+F211,Dr. Faculty111,ME,Thermo,3,4.3,98,73,90,97,8,Very Good
+F212,Dr. Faculty112,CSE,DBMS,8,4.9,96,87,98,96,0,Excellent
+F213,Dr. Faculty113,Civil,Structures,2,4.6,75,75,96,98,14,Very Good
+F214,Dr. Faculty114,ECE,Communication,19,4.0,96,75,82,93,11,Good
+F215,Dr. Faculty115,EEE,Machines,11,4.4,97,65,90,91,22,Very Good
+F216,Dr. Faculty116,EEE,Machines,13,4.7,87,61,94,80,10,Very Good
+F217,Dr. Faculty117,EEE,Control,4,4.9,82,87,96,78,21,Excellent
+F218,Dr. Faculty118,ME,Thermo,14,3.3,86,71,95,98,14,Good
+F219,Dr. Faculty119,ECE,Digital,9,4.2,99,69,94,100,15,Very Good
+F220,Dr. Faculty120,CSE,OS,20,4.6,92,65,89,95,0,Very Good
+F221,Dr. Faculty121,ME,Fluid,3,3.6,96,89,83,92,3,Very Good
+F222,Dr. Faculty122,ME,Design,10,4.1,78,73,95,93,7,Good
+F223,Dr. Faculty123,Civil,Structures,5,3.9,99,79,96,82,2,Very Good
+F224,Dr. Faculty124,ME,Manufacturing,11,4.9,86,68,80,87,23,Good
+F225,Dr. Faculty125,Civil,Structures,19,5.0,85,87,84,92,17,Very Good
+F226,Dr. Faculty126,EEE,Control,11,4.2,87,72,94,88,6,Very Good
+F227,Dr. Faculty127,ECE,Communication,19,3.9,97,84,93,79,10,Very Good
+F228,Dr. Faculty128,ME,Fluid,13,5.0,95,86,84,93,1,Excellent
+F229,Dr. Faculty129,Civil,Structures,19,3.8,73,87,94,81,16,Good
+F230,Dr. Faculty130,CSE,DBMS,5,3.9,90,64,82,93,25,Good
+F231,Dr. Faculty131,EEE,Machines,20,4.4,90,62,90,99,17,Good
+F232,Dr. Faculty132,EEE,Control,16,4.8,71,79,82,85,20,Good
+F233,Dr. Faculty133,EEE,Control,8,4.5,83,63,83,92,5,Good
+F234,Dr. Faculty134,EEE,Machines,1,3.3,95,61,89,89,11,Good
+F235,Dr. Faculty135,ECE,Digital,8,4.2,88,81,85,83,5,Very Good
+F236,Dr. Faculty136,Civil,Structures,13,4.3,77,75,98,82,7,Very Good
+F237,Dr. Faculty137,EEE,Control,15,3.7,70,88,94,87,21,Good
+F238,Dr. Faculty138,ECE,Microprocessors,3,4.0,81,78,89,98,13,Good
+F239,Dr. Faculty139,ME,Design,10,3.6,82,87,95,81,7,Very Good
+F240,Dr. Faculty140,Civil,Structures,12,4.2,92,69,80,99,12,Good
+F241,Dr. Faculty141,CSE,ML,19,4.8,94,83,81,97,23,Very Good
+F242,Dr. Faculty142,EEE,Control,8,4.3,81,67,86,97,8,Good
+F243,Dr. Faculty143,ECE,Microprocessors,4,4.8,90,61,89,92,1,Very Good
+F244,Dr. Faculty144,ECE,VLSI,3,4.8,80,83,93,83,6,Very Good
+F245,Dr. Faculty145,Civil,Structures,12,4.2,99,68,85,86,15,Very Good
+F246,Dr. Faculty146,EEE,Control,4,4.0,72,64,87,99,23,Average
+F247,Dr. Faculty147,ME,Thermo,18,3.9,95,72,80,86,17,Good
+F248,Dr. Faculty148,ME,Manufacturing,12,4.4,91,68,98,90,20,Very Good
+F249,Dr. Faculty149,CSE,Java,8,4.0,89,88,97,88,19,Very Good
+F250,Dr. Faculty150,CSE,Python,15,4.8,79,80,93,81,4,Very Good
+F251,Dr. Faculty151,CSE,ML,10,5.0,73,63,87,95,4,Good
+F252,Dr. Faculty152,ME,Fluid,12,4.4,93,82,97,91,18,Excellent
+F253,Dr. Faculty153,ME,Manufacturing,4,4.7,89,73,88,79,22,Very Good
+F254,Dr. Faculty154,ECE,Microprocessors,15,4.0,77,87,91,81,21,Good
+F255,Dr. Faculty155,Civil,Geotech,12,3.3,78,66,83,92,2,Average
+F256,Dr. Faculty156,ECE,VLSI,20,4.9,71,85,90,85,4,Very Good
+F257,Dr. Faculty157,CSE,Java,18,3.6,76,86,87,88,24,Good
+F258,Dr. Faculty158,Civil,Surveying,1,3.7,74,64,97,86,25,Good
+F259,Dr. Faculty159,CSE,Python,1,3.4,81,85,87,96,10,Good
+F260,Dr. Faculty160,ECE,Digital,9,3.3,93,73,96,81,23,Good
+F261,Dr. Faculty161,ME,Fluid,15,4.6,86,78,83,92,16,Very Good
+F262,Dr. Faculty162,Civil,Geotech,2,4.5,99,87,96,87,14,Excellent
+F263,Dr. Faculty163,CSE,ML,2,5.0,97,72,93,99,3,Excellent
+F264,Dr. Faculty164,ME,Manufacturing,3,4.8,80,79,84,80,4,Very Good
+F265,Dr. Faculty165,Civil,Geotech,19,4.2,80,72,96,87,14,Good
+F266,Dr. Faculty166,Civil,Structures,14,3.4,92,63,97,84,13,Good
+F267,Dr. Faculty167,ECE,Communication,14,3.8,84,72,93,81,10,Good
+F268,Dr. Faculty168,EEE,Power,9,3.9,74,81,95,80,2,Good
+F269,Dr. Faculty169,CSE,OS,14,3.4,93,71,84,95,1,Good
+F270,Dr. Faculty170,Civil,Structures,18,3.8,73,73,91,99,24,Good
+F271,Dr. Faculty171,CSE,Java,10,4.3,81,63,98,94,6,Good
+F272,Dr. Faculty172,ME,Manufacturing,8,4.7,81,87,97,89,3,Very Good
+F273,Dr. Faculty173,Civil,Geotech,8,4.7,97,77,97,78,19,Excellent
+F274,Dr. Faculty174,EEE,Power,1,3.5,92,84,89,88,11,Good
+F275,Dr. Faculty175,ECE,Digital,5,4.2,82,62,84,98,0,Good
+F276,Dr. Faculty176,Civil,Geotech,7,3.9,84,70,85,89,9,Good
+F277,Dr. Faculty177,EEE,Control,19,4.3,98,61,84,83,24,Good
+F278,Dr. Faculty178,CSE,ML,3,3.7,91,73,95,97,14,Good
+F279,Dr. Faculty179,EEE,Control,7,4.6,73,71,93,81,9,Good
+F280,Dr. Faculty180,Civil,Surveying,16,4.1,79,61,87,90,19,Good
+F281,Dr. Faculty181,CSE,DBMS,7,3.7,76,84,84,86,9,Good
+F282,Dr. Faculty182,CSE,Java,1,4.1,83,65,84,90,17,Good
+F283,Dr. Faculty183,Civil,Surveying,18,4.7,95,71,82,90,23,Very Good
+F284,Dr. Faculty184,ME,Design,1,4.0,72,87,90,96,13,Good
+F285,Dr. Faculty185,ME,Design,10,3.4,70,90,90,83,25,Good
+F286,Dr. Faculty186,EEE,Control,3,4.0,73,67,93,96,12,Good
+F287,Dr. Faculty187,CSE,Java,13,4.8,93,70,87,88,24,Very Good
+F288,Dr. Faculty188,CSE,Java,17,4.3,86,76,86,89,11,Good
+F289,Dr. Faculty189,ECE,VLSI,4,3.5,76,65,84,98,2,Average
+F290,Dr. Faculty190,ME,Manufacturing,15,4.6,94,78,94,99,18,Very Good
+F291,Dr. Faculty191,EEE,Power,5,4.0,85,74,89,86,18,Good
+F292,Dr. Faculty192,EEE,Machines,17,3.3,84,74,81,79,11,Average
+F293,Dr. Faculty193,CSE,Python,3,4.3,86,72,94,96,17,Very Good
+F294,Dr. Faculty194,ME,Thermo,19,4.4,80,79,95,94,4,Very Good
+F295,Dr. Faculty195,ME,Fluid,4,4.7,96,70,82,94,20,Very Good
+F296,Dr. Faculty196,CSE,DBMS,8,4.5,84,76,96,97,5,Very Good
+F297,Dr. Faculty197,EEE,Machines,10,3.9,94,70,81,98,20,Good
+F298,Dr. Faculty198,CSE,OS,11,3.4,91,72,89,86,23,Good
+F299,Dr. Faculty199,ECE,Communication,11,3.3,91,64,91,87,20,Good
+F300,Dr. Faculty200,ECE,Microprocessors,20,4.5,72,69,97,90,20,Good
