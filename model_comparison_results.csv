@@ -1,0 +1,9 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Logistic Regression,90.0,86.04,90.0,86.53
+Artificial Neural Network,80.0,75.88,80.0,77.81
+Random Forest,77.5,68.0,77.5,72.22
+Support Vector Machine,75.0,66.0,75.0,69.75
+Naive Bayes,75.0,66.96,75.0,69.44
+Gradient Boosting,72.5,70.62,72.5,71.53
+Decision Tree,67.5,68.24,67.5,67.15
+K-Nearest Neighbors,57.5,50.81,57.5,52.72
